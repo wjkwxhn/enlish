@@ -89,5 +89,227 @@ const questions = [
             "C. 在确认数据已经'forever lost'之后。",
             "D. 在把电脑交给物流人员之后。"
         ]
-    }
-];
+    },
+	
+	    // 新增的22道题目
+	    {
+	        id: 10,
+	        question: "对应句子：After earning a bachelor's degree, I was determined to do what I love.\n根据第一句，作者在获得学士学位后做了什么决定？",
+	        options: [
+	            "A. 去环游世界",
+	            "B. 决心从事自己热爱的事情",
+	            "C. 找一份高薪工作", 
+	            "D. 继续攻读博士学位"
+	        ]
+	    },
+	    {
+	        id: 11,
+	        question: "对应句子：I headed straight to graduate school to investigate the social problems that fascinated me.\n作者进入研究生院的直接目的是什么？",
+	        options: [
+	            "A. 获得更高的学历",
+	            "B. 研究令他着迷的社会问题",
+	            "C. 逃避就业压力",
+	            "D. 满足父母的期望"
+	        ]
+	    },
+	    {
+	        id: 12,
+	        question: "对应句子：For almost a decade, I told everyone I encountered that they should do the same.\n在近十年的时间里，作者向他人给出了什么建议？",
+	        options: [
+	            "A. 尽早创业",
+	            "B. 和他做出同样的选择（即追随激情）",
+	            "C. 优先考虑薪资",
+	            "D. 选择稳定的职业"
+	        ]
+	    },
+	    {
+	        id: 13,
+	        question: "对应句子：\"Follow your passion,\" I counseled.\n作者给出的核心建议是什么？",
+	        options: [
+	            "A. 追随你的激情",
+	            "B. 选择热门行业", 
+	            "C. 听从父母安排",
+	            "D. 追求物质财富"
+	        ]
+	    },
+	    {
+	        id: 14,
+	        question: "对应句子：\"You can figure out the employment stuff later.\"\n作者认为\"就业问题\"应该如何处理？",
+	        options: [
+	            "A. 是首要问题",
+	            "B. 可以稍后解决", 
+	            "C. 无需考虑",
+	            "D. 取决于市场"
+	        ]
+	    },
+	    {
+	        id: 15,
+	        question: "对应句子：It wasn't until I began to research this widely accepted career advice that I understood how problematic it really was.\n作者在什么时候意识到\"追随激情\"这一建议是有问题的？",
+	        options: [
+	            "A. 在他自己找工作的时候",
+	            "B. 在他开始研究这条建议之后", 
+	            "C. 当他听到别人失败的经历后",
+	            "D. 从他一开始就不相信"
+	        ]
+	    },
+	    {
+	        id: 16,
+	        question: "对应句子：As a sociologist, I interviewed college students and professional workers to learn what it really meant to pursue their dreams, which I will refer to here as the passion principle.\n作者通过什么方法来研究\"追求梦想\"？",
+	        options: [
+	            "A. 分析历史数据",
+	            "B. 采访大学生和职场人士", 
+	            "C. 进行大规模问卷调查",
+	            "D. 研究文学作品"
+	        ]
+	    },
+	    {
+	        id: 17,
+	        question: "对应句子：I was stunned by what I found out about this principle in the research for my new book.\n作者对他的研究发现有何反应？",
+	        options: [
+	            "A. 感到失望",
+	            "B. 感到震惊",
+	            "C. 感到兴奋",
+	            "D. 感到困惑"
+	        ]
+	    },
+	    {
+	        id: 18,
+	        question: "对应句子：Surveys show the American public has long held the passion principle in high regard as a career decision-making priority.\n美国公众普遍如何看待\"激情原则\"？",
+	        options: [
+	            "A. 持怀疑态度",
+	            "B. 认为它已经过时",
+	            "C. 高度重视它",
+	            "D. 认为它不切实际"
+	        ]
+	    },
+	    {
+	        id: 19,
+	        question: "对应句子：And its popularity is even stronger among those facing job instability.\n在哪个群体中，\"激情原则\"尤其受欢迎？",
+	        options: [
+	            "A. 高收入群体",
+	            "B. 工作不稳定的人群",
+	            "C. 退休人员",
+	            "D. 大学生"
+	        ]
+	    },
+	    {
+	        id: 20,
+	        question: "对应句子：Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment.\n激情原则的拥护者认为追随激情的主要好处是什么？",
+	        options: [
+	            "A. 获得高薪和声望",
+	            "B. 提供工作动力和成就感",
+	            "C. 保证职业稳定",
+	            "D. 减少工作时间"
+	        ]
+	    },
+	    {
+	        id: 21,
+	        question: "对应句子：Yet, what I found is that following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork.\n作者的研究发现，追随激情实际上可能导致什么？",
+	        options: [
+	            "A. 更好的工作与生活平衡",
+	            "B. 过度工作",
+	            "C. 迅速晋升",
+	            "D. 创造力下降"
+	        ]
+	    },
+	    {
+	        id: 22,
+	        question: "对应句子：I also found that promoting the pursuit of one's passion helps perpetuate social inequalities due to the fact that not everyone has the same economic resources to allow them to pursue their passion with ease.\n根据作者观点，推广\"追随激情\"可能加剧什么问题？",
+	        options: [
+	            "A. 技术差距",
+	            "B. 社会不平等",
+	            "C. 环境恶化",
+	            "D. 教育质量下降"
+	        ]
+	    },
+	    {
+	        id: 23,
+	        question: "对应句子：While the passion principle is broadly popular, not everyone has the necessary resources to turn their passion into a stable, good-paying job.\n作者指出\"激情原则\"的主要局限性是什么？",
+	        options: [
+	            "A. 它不适用于创意行业",
+	            "B. 并非人人都有资源实现它",
+	            "C. 它会导致人们变得懒惰",
+	            "D. 它忽视了个人兴趣"
+	        ]
+	    },
+	    {
+	        id: 24,
+	        question: "对应句子：Passion-seekers from wealthy families are better able to wait until a job they are passionate about comes along without worrying about student loans in the meantime.\n富裕家庭的激情追求者有什么优势？",
+	        options: [
+	            "A. 他们能获得更好的教育",
+	            "B. 他们可以不急于找工作，安心等待理想工作",
+	            "C. 他们的人脉更广",
+	            "D. 他们更清楚自己的激情所在"
+	        ]
+	    },
+	    {
+	        id: 25,
+	        question: "对应句子：They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent.\n富裕的激情追求者如何利用无薪实习？",
+	        options: [
+	            "A. 作为积累经验的主要方式",
+	            "B. 作为获得入门机会的一种途径，因为有家庭经济支持",
+	            "C. 为了逃避正式工作的压力",
+	            "D. 为了满足毕业要求"
+	        ]
+	    },
+	    {
+	        id: 26,
+	        question: "对应句子：And they often have access to parents' social networks to help them find jobs.\n富裕家庭的另一个优势是什么？",
+	        options: [
+	            "A. 他们不需要工作",
+	            "B. 他们可以依靠父母的社交网络找工作",
+	            "C. 他们天生能力更强",
+	            "D. 他们对薪资要求更低"
+	        ]
+	    },
+	    {
+	        id: 27,
+	        question: "对应句子：Surveys revealed that working-class and first-generation college graduates, regardless of their career field, are more likely than their wealthier peers to end up in low-paying unskilled jobs when they pursue their passion.\n当工人阶级和第一代大学毕业生追求激情时，更可能面临什么结果？",
+	        options: [
+	            "A. 迅速获得成功",
+	            "B. 最终从事低薪非技术性工作",
+	            "C. 获得稳定的公务员职位",
+	            "D. 创办自己的公司"
+	        ]
+	    },
+	    {
+	        id: 28,
+	        question: "对应句子：Colleges, workplaces and career counselors who promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socioeconomic inequalities among career aspirants.\n作者批评机构在推广\"追随激情\"时忽略了什么？",
+	        options: [
+	            "A. 提供足够的实习机会",
+	            "B. 创造公平的竞争环境",
+	            "C. 提供准确的行业信息",
+	            "D. 强调努力工作的重要性"
+	        ]
+	    },
+	    {
+	        id: 29,
+	        question: "对应句子：It's not just well-off passion-seekers who benefit from the passion principle. Employers of passionate workers do, too.\n除了激情追求者本人，还有谁从\"激情原则\"中受益？",
+	        options: [
+	            "A. 大学",
+	            "B. 政府",
+	            "C. 雇主",
+	            "D. 职业顾问"
+	        ]
+	    },
+	    {
+	        id: 30,
+	        question: "对应句子：Potential employers showed greater interest in passionate applicants in part because they believed the applicants would work hard at their jobs without expecting an increase in pay.\n为什么雇主更喜欢有激情的求职者？",
+	        options: [
+	            "A. 他们认为这些人不需要培训",
+	            "B. 他们认为这些人会努力工作且不期望高薪",
+	            "C. 这些人能带来更多客户",
+	            "D. 这些人更有领导力"
+	        ]
+	    },
+	    {
+	        id: 31,
+	        question: "对应句子：They even sacrifice a good salary, job stability and leisure time to work in a job they love.\n有激情的员工可能会为了自己热爱的工作牺牲什么？",
+	        options: [
+	            "A. 他们的个人爱好",
+	            "B. 高薪、稳定性和闲暇时间",
+	            "C. 与家人的关系",
+	            "D. 他们的健康"
+	        ]
+	    }
+	];

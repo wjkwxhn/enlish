@@ -3,11 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>选择题练习</title>
+    <title>选择题练习系统</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="container">
+        <!-- 顶部信息栏 -->
+        <div class="top-info">
+            <div class="timer" id="timer">用时: 00:00</div>
+            <div class="stats" id="stats">正确: 0/0</div>
+        </div>
+        
         <div class="progress-bar">
             <div class="progress" id="progress"></div>
         </div>
@@ -23,12 +29,43 @@
         <div class="controls">
             <button id="prev-btn" disabled>上一题</button>
             <button id="next-btn">下一题</button>
+            <button id="select-btn">选择题目</button>
+            <button id="wrong-questions-btn">错题重做</button>
             <button id="restart-btn" style="display: none;">重新开始</button>
         </div>
         
         <div class="score-container" id="score-container">
             <div class="score" id="score"></div>
+            <div class="time-used" id="time-used"></div>
             <div class="completion-message">您已完成所有题目！</div>
+            <button id="review-wrong-btn" style="display: none;">复习错题</button>
+            <button id="show-stats-btn">查看详细统计</button>
+        </div>
+    </div>
+
+    <!-- 选题模态框 -->
+    <div class="modal" id="question-modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" id="close-modal">&times;</span>
+            <h3>选择题目</h3>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="all">全部题目</button>
+                <button class="tab-btn" data-tab="wrong">错题</button>
+            </div>
+            <div class="question-list" id="question-list">
+                <!-- 题目列表会在这里动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 统计信息模态框 -->
+    <div class="modal" id="stats-modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" id="close-stats-modal">&times;</span>
+            <h3>学习统计</h3>
+            <div class="stats-content" id="stats-content">
+                <!-- 统计内容会在这里动态生成 -->
+            </div>
         </div>
     </div>
 
