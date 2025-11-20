@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>选择题练习</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        
+        <div class="question-counter" id="question-counter"></div>
+        
+        <div class="question-container">
+            <div class="question-text" id="question-text"></div>
+            <div class="options" id="options"></div>
+            <div class="feedback" id="feedback"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="prev-btn" disabled>上一题</button>
+            <button id="next-btn">下一题</button>
+            <button id="restart-btn" style="display: none;">重新开始</button>
+        </div>
+        
+        <div class="score-container" id="score-container">
+            <div class="score" id="score"></div>
+            <div class="completion-message">您已完成所有题目！</div>
+        </div>
+    </div>
+
+    <script src="js/questions.js"></script>
+    <script src="js/answers.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
